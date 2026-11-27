@@ -4,7 +4,7 @@ Solution complète découpée en **4 projets exécutables** couvrant l'intégral
 1. **`Projet_Embedding`** — Partie 1 : Embeddings multilingues locaux (`BAAI/bge-m3` via ONNX INT8), similarité cosinus (`TensorPrimitives`), phrases pièges et recherche sémantique ChromaDB vs mots-clés sur 20 FAQ.
 2. **`Projet_Evals`** — Partie 2 : Golden Dataset de 15 cas (simples, hors périmètre, injections de prompt), 4 familles de métriques (Exact/F1, Cosinus + citation, Règle métier, `LLM-as-Judge`), mesure de variance sur 5 runs et comparaison de 2 prompts système.
 3. **`Projet_FilRouge`** — Rendu final : Assistant support RAG **NovaPay** sur un corpus de **25 documents** indexés dans ChromaDB, évalué automatiquement sur **20 cas** avec rapport comparatif complet **Système V1 vs Système V2**.
-4. **`Projet_Phoenix`** — Module avancé (Paliers 1 & 2) : Instrumentation OpenTelemetry / OpenInference (traces + spans Retrieval/LLM) et comparaison d'Experiments dans **Arize Phoenix** (`http://localhost:6006`).
+4. **`Projet_Phoenix`** — Module avancé (**Paliers 1, 2 & 3**) : Instrumentation OpenTelemetry / OpenInference (compatible **Arize Phoenix** et **Langfuse**), comparaison d'Experiments, confrontation des évaluateurs Phoenix vs juge maison et projection PCA 2D vectorielle des embeddings (`BAAI/bge-m3`).
 
 ---
 

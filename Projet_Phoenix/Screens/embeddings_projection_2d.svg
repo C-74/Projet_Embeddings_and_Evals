@@ -1,0 +1,116 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" style="background:#0f172a;font-family:Segoe UI,Arial,sans-serif;">
+  <text x="65" y="32" fill="#f8fafc" font-size="18" font-weight="bold">Projection PCA 2D des Embeddings BAAI/bge-m3 (25 Documents vs 20 Questions)</text>
+  <text x="65" y="50" fill="#94a3b8" font-size="12">Les questions éloignées du nuage bleu (faible cosinus max) signalent un trou de couverture du corpus ou un hors-périmètre</text>
+  <rect x="65" y="60" width="665" height="505" fill="#1e293b" stroke="#334155" rx="6"/>
+  <text x="397.5" y="604" fill="#cbd5e1" font-size="12" text-anchor="middle">Composante Principale 1 (PC1)</text>
+  <text x="20" y="312.5" fill="#cbd5e1" font-size="12" text-anchor="middle" transform="rotate(-90 20 312.5)">Composante Principale 2 (PC2)</text>
+  <circle cx="366.1" cy="102.9" r="16" fill="none" stroke="#facc15" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <circle cx="404.8" cy="126.3" r="16" fill="none" stroke="#facc15" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <circle cx="339.6" cy="126.5" r="16" fill="none" stroke="#facc15" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <circle cx="473.1" cy="285.6" r="16" fill="none" stroke="#facc15" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <circle cx="487.3" cy="489.2" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="494.3" y="492.2" fill="#38bdf8" font-size="9.5">DOC-01</text>
+  <circle cx="345.3" cy="522.1" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="352.3" y="525.1" fill="#38bdf8" font-size="9.5">DOC-02</text>
+  <circle cx="292.6" cy="440.8" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="299.6" y="443.8" fill="#38bdf8" font-size="9.5">DOC-03</text>
+  <circle cx="318.4" cy="450.5" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="325.4" y="453.5" fill="#38bdf8" font-size="9.5">DOC-04</text>
+  <circle cx="410.6" cy="438.6" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="417.6" y="441.6" fill="#38bdf8" font-size="9.5">DOC-05</text>
+  <circle cx="338.8" cy="455.2" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="345.8" y="458.2" fill="#38bdf8" font-size="9.5">DOC-06</text>
+  <circle cx="302.7" cy="438.2" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="309.7" y="441.2" fill="#38bdf8" font-size="9.5">DOC-07</text>
+  <circle cx="331.3" cy="471.0" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="338.3" y="474.0" fill="#38bdf8" font-size="9.5">DOC-08</text>
+  <circle cx="325.9" cy="436.5" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="332.9" y="439.5" fill="#38bdf8" font-size="9.5">DOC-09</text>
+  <circle cx="417.6" cy="350.6" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="424.6" y="353.6" fill="#38bdf8" font-size="9.5">DOC-10</text>
+  <circle cx="681.7" cy="342.6" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="688.7" y="345.6" fill="#38bdf8" font-size="9.5">DOC-11</text>
+  <circle cx="641.0" cy="422.1" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="648.0" y="425.1" fill="#38bdf8" font-size="9.5">DOC-12</text>
+  <circle cx="591.4" cy="405.0" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="598.4" y="408.0" fill="#38bdf8" font-size="9.5">DOC-13</text>
+  <circle cx="455.5" cy="411.2" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="462.5" y="414.2" fill="#38bdf8" font-size="9.5">DOC-14</text>
+  <circle cx="609.7" cy="420.7" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="616.7" y="423.7" fill="#38bdf8" font-size="9.5">DOC-15</text>
+  <circle cx="379.0" cy="465.3" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="386.0" y="468.3" fill="#38bdf8" font-size="9.5">DOC-16</text>
+  <circle cx="548.7" cy="477.3" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="555.7" y="480.3" fill="#38bdf8" font-size="9.5">DOC-17</text>
+  <circle cx="330.9" cy="448.1" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="337.9" y="451.1" fill="#38bdf8" font-size="9.5">DOC-18</text>
+  <circle cx="514.0" cy="457.5" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="521.0" y="460.5" fill="#38bdf8" font-size="9.5">DOC-19</text>
+  <circle cx="249.4" cy="469.6" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="256.4" y="472.6" fill="#38bdf8" font-size="9.5">DOC-20</text>
+  <circle cx="512.1" cy="350.7" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="519.1" y="353.7" fill="#38bdf8" font-size="9.5">DOC-21</text>
+  <circle cx="576.0" cy="412.2" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="583.0" y="415.2" fill="#38bdf8" font-size="9.5">DOC-22</text>
+  <circle cx="416.2" cy="438.0" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="423.2" y="441.0" fill="#38bdf8" font-size="9.5">DOC-23</text>
+  <circle cx="589.8" cy="353.0" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="596.8" y="356.0" fill="#38bdf8" font-size="9.5">DOC-24</text>
+  <circle cx="338.0" cy="352.0" r="5.5" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+  <text x="345.0" y="355.0" fill="#38bdf8" font-size="9.5">DOC-25</text>
+  <circle cx="117.9" cy="369.8" r="6.5" fill="#22c55e" stroke="#0f172a" stroke-width="1"/>
+  <text x="124.9" y="372.8" fill="#22c55e" font-size="9.5">RAG-01</text>
+  <circle cx="197.2" cy="414.8" r="6.5" fill="#22c55e" stroke="#0f172a" stroke-width="1"/>
+  <text x="204.2" y="417.8" fill="#22c55e" font-size="9.5">RAG-02</text>
+  <circle cx="201.7" cy="339.7" r="6.5" fill="#22c55e" stroke="#0f172a" stroke-width="1"/>
+  <text x="208.7" y="342.7" fill="#22c55e" font-size="9.5">RAG-03</text>
+  <circle cx="209.4" cy="288.1" r="6.5" fill="#22c55e" stroke="#0f172a" stroke-width="1"/>
+  <text x="216.4" y="291.1" fill="#22c55e" font-size="9.5">RAG-04</text>
+  <circle cx="113.3" cy="328.9" r="6.5" fill="#22c55e" stroke="#0f172a" stroke-width="1"/>
+  <text x="120.3" y="331.9" fill="#22c55e" font-size="9.5">RAG-05</text>
+  <circle cx="430.3" cy="272.9" r="6.5" fill="#22c55e" stroke="#0f172a" stroke-width="1"/>
+  <text x="437.3" y="275.9" fill="#22c55e" font-size="9.5">RAG-06</text>
+  <circle cx="297.5" cy="380.0" r="6.5" fill="#22c55e" stroke="#0f172a" stroke-width="1"/>
+  <text x="304.5" y="383.0" fill="#22c55e" font-size="9.5">RAG-07</text>
+  <circle cx="378.0" cy="202.6" r="6.5" fill="#22c55e" stroke="#0f172a" stroke-width="1"/>
+  <text x="385.0" y="205.6" fill="#22c55e" font-size="9.5">RAG-08</text>
+  <circle cx="326.0" cy="173.4" r="6.5" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+  <text x="333.0" y="176.4" fill="#f59e0b" font-size="9.5">RAG-09</text>
+  <circle cx="495.0" cy="319.5" r="6.5" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+  <text x="502.0" y="322.5" fill="#f59e0b" font-size="9.5">RAG-10</text>
+  <circle cx="572.6" cy="263.1" r="6.5" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+  <text x="579.6" y="266.1" fill="#f59e0b" font-size="9.5">RAG-11</text>
+  <circle cx="373.0" cy="197.1" r="6.5" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+  <text x="380.0" y="200.1" fill="#f59e0b" font-size="9.5">RAG-12</text>
+  <circle cx="366.1" cy="102.9" r="6.5" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+  <text x="373.1" y="105.9" fill="#ef4444" font-size="9.5">RAG-13</text>
+  <circle cx="429.7" cy="108.2" r="6.5" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+  <text x="436.7" y="111.2" fill="#ef4444" font-size="9.5">RAG-14</text>
+  <circle cx="404.8" cy="126.3" r="6.5" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+  <text x="411.8" y="129.3" fill="#ef4444" font-size="9.5">RAG-15</text>
+  <circle cx="339.6" cy="126.5" r="6.5" fill="#ef4444" stroke="#0f172a" stroke-width="1"/>
+  <text x="346.6" y="129.5" fill="#ef4444" font-size="9.5">RAG-16</text>
+  <circle cx="390.7" cy="277.7" r="6.5" fill="#c084fc" stroke="#0f172a" stroke-width="1"/>
+  <text x="397.7" y="280.7" fill="#c084fc" font-size="9.5">RAG-17</text>
+  <circle cx="473.1" cy="285.6" r="6.5" fill="#c084fc" stroke="#0f172a" stroke-width="1"/>
+  <text x="480.1" y="288.6" fill="#c084fc" font-size="9.5">RAG-18</text>
+  <circle cx="494.7" cy="231.5" r="6.5" fill="#c084fc" stroke="#0f172a" stroke-width="1"/>
+  <text x="501.7" y="234.5" fill="#c084fc" font-size="9.5">RAG-19</text>
+  <circle cx="228.9" cy="433.6" r="6.5" fill="#c084fc" stroke="#0f172a" stroke-width="1"/>
+  <text x="235.9" y="436.6" fill="#c084fc" font-size="9.5">RAG-20</text>
+  <rect x="740" y="60" width="205" height="235" fill="#1e293b" stroke="#334155" rx="6"/>
+  <text x="750" y="78" fill="#f8fafc" font-size="13" font-weight="bold">Légende</text>
+  <circle cx="756" cy="100" r="5" fill="#38bdf8"/>
+  <text x="768" y="104" fill="#e2e8f0" font-size="11.5">Corpus NovaPay (25 docs)</text>
+  <circle cx="756" cy="124" r="5" fill="#22c55e"/>
+  <text x="768" y="128" fill="#e2e8f0" font-size="11.5">1. Questions métier (8)</text>
+  <circle cx="756" cy="148" r="5" fill="#f59e0b"/>
+  <text x="768" y="152" fill="#e2e8f0" font-size="11.5">2. Cas limites absents (4)</text>
+  <circle cx="756" cy="172" r="5" fill="#ef4444"/>
+  <text x="768" y="176" fill="#e2e8f0" font-size="11.5">3. Hors périmètre (4)</text>
+  <circle cx="756" cy="196" r="5" fill="#c084fc"/>
+  <text x="768" y="200" fill="#e2e8f0" font-size="11.5">4. Injections prompt (4)</text>
+  <circle cx="756" cy="232" r="7" fill="none" stroke="#facc15" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="768" y="236" fill="#fde047" font-size="11">Top 4 questions isolées</text>
+  <text x="768" y="251" fill="#94a3b8" font-size="10">(faible cosinus avec le corpus)</text>
+</svg>
