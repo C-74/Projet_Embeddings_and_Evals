@@ -1,4 +1,6 @@
 <Solution>
   <Folder Name="/Éléments de solution/" />
   <Project Path="Projet_Embedding/Projet_Embedding.csproj" />
+  <Project Path="Projet_Evals/Projet_Evals.csproj" />
+  <Project Path="Projet_FilRouge/Projet_FilRouge.csproj" />
 </Solution>
