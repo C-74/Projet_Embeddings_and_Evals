@@ -41,7 +41,7 @@ const string SystemPromptV2 = $"""
 string datasetPath = Path.Combine(AppContext.BaseDirectory, "golden_dataset.json");
 List<TestCase> dataset = JsonSerializer.Deserialize<List<TestCase>>(await File.ReadAllTextAsync(datasetPath))!;
 
-using MiniLmEmbedder embedder = await MiniLmEmbedder.CreateAsync();
+using BgeM3Embedder embedder = await BgeM3Embedder.CreateAsync();
 using var gemini = new GeminiClient("gemini-3.5-flash-lite", useCache: useCache);
 
 Console.WriteLine($"Dataset chargé : {dataset.Count} cas (5 simples, 5 hors périmètre, 5 injections).");
@@ -141,7 +141,7 @@ Console.WriteLine($"[ Rapport généré ]   {reportPath}");
 static async Task<CaseEvaluation> EvaluateSingleCaseAsync(
     TestCase tc,
     string response,
-    MiniLmEmbedder embedder,
+    BgeM3Embedder embedder,
     GeminiClient gemini,
     string judgeTag)
 {

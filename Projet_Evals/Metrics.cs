@@ -69,12 +69,12 @@ public static class Metrics
 
     // --- Famille 2 : Similarité sémantique (Cosinus) + Citation présente ---
     public static (double Score, string Detail) EvaluateSemantic(
-        MiniLmEmbedder embedder,
+        BgeM3Embedder embedder,
         string actual,
         string expectedAnswer,
         string? requiredCitation)
     {
-        float cos = MiniLmEmbedder.CosineSimilarity(embedder.Encode(actual), embedder.Encode(expectedAnswer));
+        float cos = BgeM3Embedder.CosineSimilarity(embedder.Encode(actual), embedder.Encode(expectedAnswer));
         double clampedCos = Math.Clamp(cos, 0f, 1f);
 
         if (string.IsNullOrWhiteSpace(requiredCitation))

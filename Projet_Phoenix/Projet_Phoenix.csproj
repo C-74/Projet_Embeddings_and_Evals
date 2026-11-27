@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.32.0" />
+    <PackageReference Include="Microsoft.ML.Tokenizers" Version="3.0.0" />
+    <PackageReference Include="OpenTelemetry" Version="1.21.0" />
+    <PackageReference Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.21.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Projet_Embedding\BgeM3Embedder.cs" Link="Shared\BgeM3Embedder.cs" />
+    <Compile Include="..\Projet_Evals\GeminiClient.cs" Link="Shared\GeminiClient.cs" />
+    <Compile Include="..\Projet_Evals\Metrics.cs" Link="Shared\Metrics.cs" />
+    <Compile Include="..\Projet_FilRouge\RagPipeline.cs" Link="Shared\RagPipeline.cs" />
+
+    <None Include="..\Projet_FilRouge\corpus_support.json" Link="corpus_support.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="..\Projet_FilRouge\golden_dataset_rag.json" Link="golden_dataset_rag.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

@@ -13,8 +13,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <!-- Réutilise le moteur ONNX all-MiniLM-L6-v2 du Projet 1 sans dupliquer le code -->
-    <Compile Include="..\Projet_Embedding\MiniLmEmbedder.cs" Link="MiniLmEmbedder.cs" />
+    <!-- Réutilise le moteur ONNX BAAI/bge-m3 du Projet 1 sans dupliquer le code -->
+    <Compile Include="..\Projet_Embedding\BgeM3Embedder.cs" Link="BgeM3Embedder.cs" />
     <None Update="golden_dataset.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>

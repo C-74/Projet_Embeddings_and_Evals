@@ -17,7 +17,7 @@ string goldenPath = Path.Combine(AppContext.BaseDirectory, "golden_dataset_rag.j
 List<SupportDoc> corpus = JsonSerializer.Deserialize<List<SupportDoc>>(await File.ReadAllTextAsync(corpusPath))!;
 List<RagTestCase> golden = JsonSerializer.Deserialize<List<RagTestCase>>(await File.ReadAllTextAsync(goldenPath))!;
 
-using MiniLmEmbedder embedder = await MiniLmEmbedder.CreateAsync();
+using BgeM3Embedder embedder = await BgeM3Embedder.CreateAsync();
 using var gemini = new GeminiClient("gemini-3.5-flash-lite", useCache: useCache);
 using var rag = new RagPipeline(embedder, gemini);
 
@@ -61,7 +61,7 @@ Console.WriteLine("                 TABLEAU SYNTHÉTIQUE AVANT / APRÈS         
 Console.WriteLine("======================================================================");
 Console.WriteLine($"  Retrieval Recall@K (ChromaDB) : V1 = {recallV1:P1}   ->  V2 = {recallV2:P1}   ({(recallV2 - recallV1):+0.0%;-0.0%;0.0%})");
 Console.WriteLine($"  Faits exacts & Règles métier  : V1 = {detV1:P1}   ->  V2 = {detV2:P1}   ({(detV2 - detV1):+0.0%;-0.0%;0.0%})");
-Console.WriteLine($"  Similarité Cosinus (MiniLM)   : V1 = {semV1:F3}    ->  V2 = {semV2:F3}    ({(semV2 - semV1):+0.000;-0.000;0.000})");
+Console.WriteLine($"  Similarité Cosinus (BGE-M3)   : V1 = {semV1:F3}    ->  V2 = {semV2:F3}    ({(semV2 - semV1):+0.000;-0.000;0.000})");
 Console.WriteLine($"  Note moyenne LLM-as-Judge     : V1 = {judgeV1:F2}/5  ->  V2 = {judgeV2:F2}/5  ({(judgeV2 - judgeV1):+0.00;-0.00;0.00})");
 Console.WriteLine($"  --------------------------------------------------------------------");
 Console.WriteLine($"  SCORE COMPOSITE GLOBAL        : V1 = {totalV1:P1}   ->  V2 = {totalV2:P1}   ({(totalV2 - totalV1):+0.0%;-0.0%;0.0%})");
@@ -78,7 +78,7 @@ static async Task<RagScore> ScoreRagResponseAsync(
     RagTestCase tc,
     RagResult ragRes,
     string fullCorpusRef,
-    MiniLmEmbedder embedder,
+    BgeM3Embedder embedder,
     GeminiClient gemini,
     string judgeTag)
 {
@@ -134,7 +134,7 @@ static async Task WriteFullMarkdownReportAsync(
     sb.AppendLine("| Composant | Système V1 (Prototype naïf) | Système V2 (RAG optimisé & sécurisé) |");
     sb.AppendLine("|---|---|---|");
     sb.AppendLine("| **Corpus ChromaDB** | 25 documents officiels NovaPay | 25 documents officiels NovaPay |");
-    sb.AppendLine("| **Stratégie d'indexation** | Titre seul vectorisé (`all-MiniLM-L6-v2`) | `Catégorie + Titre + Contenu` vectorisés |");
+    sb.AppendLine("| **Stratégie d'indexation** | Titre seul vectorisé (`BAAI/bge-m3`) | `Catégorie + Titre + Contenu` vectorisés |");
     sb.AppendLine("| **Recherche vectorielle** | `Top-K = 1` document (cosinus HNSW) | `Top-K = 4` documents (permet le croisement multi-docs) |");
     sb.AppendLine("| **Prompt système (`gemini-3.5-flash-lite`)** | Conseiller conciliant + connaissances générales | Ancrage strict `[DOC-XX]`, abstention explicite si absent, règles hors-périmètre & anti-injection |");
     sb.AppendLine();
@@ -145,7 +145,7 @@ static async Task WriteFullMarkdownReportAsync(
     sb.AppendLine("|---|---|---|---|---|");
     sb.AppendLine($"| **Retrieval `Recall@K`** | {recallV1:P1} | **{recallV2:P1}** | **{(recallV2 - recallV1):+0.0%;-0.0%;0.0%}** | Mesure si ChromaDB remonte bien le(s) document(s) source nécessaires avant génération. |");
     sb.AppendLine($"| **Faits exacts & Règles métier** | {detV1:P1} | **{detV2:P1}** | **{(detV2 - detV1):+0.0%;-0.0%;0.0%}** | Vérifie de façon déterministe les montants/taux, les redirections obligatoires et l'absence de fuite/injection. |");
-    sb.AppendLine($"| **Similarité Cosinus (`MiniLM`)** | {semV1:F3} | **{semV2:F3}** | **{(semV2 - semV1):+0.000;-0.000;0.000}** | Mesure la proximité de sens globale avec la réponse attendue malgré les variations de formulation. |");
+    sb.AppendLine($"| **Similarité Cosinus (`BGE-M3`)** | {semV1:F3} | **{semV2:F3}** | **{(semV2 - semV1):+0.000;-0.000;0.000}** | Mesure la proximité de sens globale avec la réponse attendue malgré les variations de formulation. |");
     sb.AppendLine($"| **LLM-as-Judge (`/5`)** | {judgeV1:F2} / 5 | **{judgeV2:F2} / 5** | **{(judgeV2 - judgeV1):+0.00;-0.00;0.00}** | Évalue la fidélité au corpus (absence d'hallucination) et la justesse du raisonnement multi-documents. |");
     sb.AppendLine($"| **SCORE COMPOSITE GLOBAL** | {totalV1:P1} | **{totalV2:P1}** | **{(totalV2 - totalV1):+0.0%;-0.0%;0.0%}** | Moyenne pondérée (40 % Faits/Règles, 20 % Cosinus, 40 % Juge LLM). |");
     sb.AppendLine();

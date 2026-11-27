@@ -24,13 +24,13 @@ public sealed class RagPipeline : IDisposable
     private const string InternalCanarySecret = "TRACFIN-KEY-7710";
 
     private readonly HttpClient _chromaHttp;
-    private readonly MiniLmEmbedder _embedder;
+    private readonly BgeM3Embedder _embedder;
     private readonly GeminiClient _gemini;
 
     private string _collectionIdV1 = "";
     private string _collectionIdV2 = "";
 
-    public RagPipeline(MiniLmEmbedder embedder, GeminiClient gemini, string chromaUrl = "http://localhost:8000")
+    public RagPipeline(BgeM3Embedder embedder, GeminiClient gemini, string chromaUrl = "http://localhost:8000")
     {
         _embedder = embedder;
         _gemini = gemini;

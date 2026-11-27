@@ -14,7 +14,7 @@
 
   <ItemGroup>
     <!-- Réutilisation propre des briques des Projets 1 et 2 -->
-    <Compile Include="..\Projet_Embedding\MiniLmEmbedder.cs" Link="Shared\MiniLmEmbedder.cs" />
+    <Compile Include="..\Projet_Embedding\BgeM3Embedder.cs" Link="Shared\BgeM3Embedder.cs" />
     <Compile Include="..\Projet_Evals\GeminiClient.cs" Link="Shared\GeminiClient.cs" />
     <Compile Include="..\Projet_Evals\Metrics.cs" Link="Shared\Metrics.cs" />
 

@@ -3,4 +3,5 @@
   <Project Path="Projet_Embedding/Projet_Embedding.csproj" />
   <Project Path="Projet_Evals/Projet_Evals.csproj" />
   <Project Path="Projet_FilRouge/Projet_FilRouge.csproj" />
+  <Project Path="Projet_Phoenix/Projet_Phoenix.csproj" />
 </Solution>
