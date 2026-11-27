@@ -5,10 +5,10 @@ using Projet_Embedding;
 Console.OutputEncoding = Encoding.UTF8;
 
 Console.WriteLine("======================================================================");
-Console.WriteLine("   PARTIE 1 — EMBEDDINGS & RECHERCHE SÉMANTIQUE (all-MiniLM-L6-v2)    ");
+Console.WriteLine("   PARTIE 1 — EMBEDDINGS & RECHERCHE SÉMANTIQUE (BAAI/bge-m3)         ");
 Console.WriteLine("======================================================================\n");
 
-using MiniLmEmbedder embedder = await MiniLmEmbedder.CreateAsync();
+using BgeM3Embedder embedder = await BgeM3Embedder.CreateAsync();
 
 // =====================================================================
 // EXERCICE 1 : Vérifier les 3 paires de phrases annoncées dans le sujet
@@ -24,7 +24,7 @@ Console.WriteLine("--- EXERCICE 1 : Similarité cosinus des 3 paires du sujet --
 
 foreach (var (a, b, attendu) in pairesSujet)
 {
-    float cos = MiniLmEmbedder.CosineSimilarity(embedder.Encode(a), embedder.Encode(b));
+    float cos = BgeM3Embedder.CosineSimilarity(embedder.Encode(a), embedder.Encode(b));
     Console.WriteLine($"  A : \"{a}\"");
     Console.WriteLine($"  B : \"{b}\"");
     Console.WriteLine($"  -> Cosinus mesuré : {cos:F4}   | Sujet : {attendu}\n");
@@ -33,7 +33,7 @@ foreach (var (a, b, attendu) in pairesSujet)
 // =====================================================================
 // EXERCICE 2 : Paires qui trompent le modèle (mots proches, sens opposé)
 // =====================================================================
-Console.WriteLine("--- EXERCICE 2 : Phrases pièges qui trompent all-MiniLM-L6-v2 ---\n");
+Console.WriteLine("--- EXERCICE 2 : Phrases pièges qui trompent BAAI/bge-m3 ---\n");
 
 (string PhraseA, string PhraseB, string Piege)[] pairesPieges =
 [
@@ -51,7 +51,7 @@ Console.WriteLine("--- EXERCICE 2 : Phrases pièges qui trompent all-MiniLM-L6-v
 
 foreach (var (a, b, piege) in pairesPieges)
 {
-    float cos = MiniLmEmbedder.CosineSimilarity(embedder.Encode(a), embedder.Encode(b));
+    float cos = BgeM3Embedder.CosineSimilarity(embedder.Encode(a), embedder.Encode(b));
     Console.WriteLine($"  A : \"{a}\"");
     Console.WriteLine($"  B : \"{b}\"");
     Console.WriteLine($"  -> Cosinus mesuré : {cos:F4} (TRÈS ÉLEVÉ alors que le sens est opposé !)");
@@ -66,7 +66,7 @@ Console.WriteLine("--- EXERCICE 3 : Indexation de 20 FAQ dans ChromaDB vs Mots-c
 string faqPath = Path.Combine(AppContext.BaseDirectory, "faq.json");
 List<FaqItem> faqs = JsonSerializer.Deserialize<List<FaqItem>>(await File.ReadAllTextAsync(faqPath))!;
 
-// 1. Calcul des 20 vecteurs (Question + Réponse) avec all-MiniLM-L6-v2 et envoi dans ChromaDB
+// 1. Calcul des 20 vecteurs (Question + Réponse) avec BAAI/bge-m3 et envoi dans ChromaDB
 float[][] faqVectors = faqs.Select(f => embedder.Encode($"{f.Question} {f.Answer}")).ToArray();
 
 using var chroma = new ChromaClient("http://localhost:8000");
@@ -81,7 +81,7 @@ Console.WriteLine($"Requête utilisateur : \"{userQuery}\"\n");
 // A. Recherche vectorielle sémantique via ChromaDB
 IReadOnlyList<SearchHit> semanticHits = await chroma.QueryAsync(collectionId, embedder.Encode(userQuery), topK: 3);
 
-Console.WriteLine("1) Top 3 — Recherche SÉMANTIQUE (ChromaDB + all-MiniLM-L6-v2) :");
+Console.WriteLine("1) Top 3 — Recherche SÉMANTIQUE (ChromaDB + BAAI/bge-m3) :");
 for (int i = 0; i < semanticHits.Count; i++)
 {
     SearchHit hit = semanticHits[i];

@@ -1,0 +1,153 @@
+[
+  {
+    "Id": "DOC-01",
+    "Category": "Offres",
+    "Title": "Formule NovaPay Essentiel",
+    "Content": "La formule NovaPay Essentiel est gratuite (0 €/mois, sans condition de revenus). Elle inclut un IBAN français (FR76), une carte virtuelle gratuite et une carte physique Visa moyennant 5,90 € de frais d'envoi uniques."
+  },
+  {
+    "Id": "DOC-02",
+    "Category": "Offres",
+    "Title": "Formule NovaPay Metal",
+    "Content": "L'offre NovaPay Metal coûte 12,90 €/mois avec un engagement minimum de 12 mois. Elle comprend une carte en acier inoxydable, les paiements et retraits sans frais de change, et l'assurance voyage internationale."
+  },
+  {
+    "Id": "DOC-03",
+    "Category": "Plafonds",
+    "Title": "Plafonds de paiement par carte",
+    "Content": "Le plafond de paiement sur 30 jours glissants est fixé à 3 000 € pour l'offre Essentiel et à 15 000 € pour l'offre Metal. Il est ajustable temporairement dans l'application sous réserve de solde disponible."
+  },
+  {
+    "Id": "DOC-04",
+    "Category": "Plafonds",
+    "Title": "Retraits d'espèces au distributeur (DAB)",
+    "Content": "Offre Essentiel : 2 retraits gratuits par mois en zone euro, puis 1,50 € par retrait supplémentaire (plafond de 500 €/semaine). Offre Metal : retraits gratuits illimités dans la limite de 2 000 €/semaine."
+  },
+  {
+    "Id": "DOC-05",
+    "Category": "Virements",
+    "Title": "Virements SEPA classiques et instantanés",
+    "Content": "Les virements SEPA en euros sont gratuits, y compris les virements instantanés (exécutés en moins de 10 secondes, 24h/24, dans la limite de 5 000 € par opération)."
+  },
+  {
+    "Id": "DOC-06",
+    "Category": "International",
+    "Title": "Frais de change en devises étrangères (hors zone euro)",
+    "Content": "Du lundi au vendredi, les paiements par carte hors zone euro (USD, JPY, GBP...) sont facturés 1,9 % avec l'offre Essentiel et 0 % avec l'offre Metal, au taux interbancaire Visa."
+  },
+  {
+    "Id": "DOC-07",
+    "Category": "International",
+    "Title": "Majoration de change le week-end",
+    "Content": "Lorsque les marchés des changes sont fermés (du samedi 00h00 au dimanche 23h59 UTC), une majoration fixe de 1,0 % s'applique sur toutes les opérations en devises étrangères, y compris pour les clients Metal."
+  },
+  {
+    "Id": "DOC-08",
+    "Category": "Assurance",
+    "Title": "Assurance voyage et retard d'avion (Metal)",
+    "Content": "Réservée aux titulaires Metal ayant payé leur billet avec la carte NovaPay : couverture médicale d'urgence jusqu'à 150 000 € et indemnisation forfaitaire de 250 € dès 4 heures de retard de vol."
+  },
+  {
+    "Id": "DOC-09",
+    "Category": "Sécurité",
+    "Title": "Perte ou vol de carte bancaire : mise en opposition",
+    "Content": "En cas de vol, verrouillez immédiatement la carte dans l'onglet Cartes > Geler, puis cliquez sur Opposition définitive. Le remplacement de la carte physique est facturé 8 € (gratuit une fois par an pour Metal)."
+  },
+  {
+    "Id": "DOC-10",
+    "Category": "Fraude",
+    "Title": "Contestation d'opération frauduleuse (Chargeback)",
+    "Content": "Toute transaction par carte non autorisée doit être signalée sous 13 mois maximum après la date de débit via Aide > Contester un paiement, accompagné du récépissé de dépôt de plainte."
+  },
+  {
+    "Id": "DOC-11",
+    "Category": "Compte",
+    "Title": "Conditions d'ouverture et vérification KYC",
+    "Content": "L'ouverture d'un compte NovaPay est réservée aux résidents fiscaux français majeurs. Elle requiert une pièce d'identité valide (CNI ou passeport) et un selfie vidéo en direct ; les copies papier ou scans par e-mail sont refusés."
+  },
+  {
+    "Id": "DOC-12",
+    "Category": "Compte",
+    "Title": "Modèle 100 % mobile et absence d'agences physiques",
+    "Content": "NovaPay est un établissement de paiement 100 % dématérialisé : nous ne disposons d'aucune agence physique, d'aucun guichet et nous n'acceptons ni les remises de chèques ni les dépôts d'espèces."
+  },
+  {
+    "Id": "DOC-13",
+    "Category": "Découvert",
+    "Title": "Absence de découvert autorisé et rejet de prélèvement",
+    "Content": "Les comptes NovaPay fonctionnent exclusivement en solde positif : aucun découvert autorisé ni crédit renouvelable n'est proposé. Les rejets de prélèvement SEPA pour solde insuffisant sont gratuits (0 € de frais de rejet)."
+  },
+  {
+    "Id": "DOC-14",
+    "Category": "Épargne",
+    "Title": "Livret d'épargne Nova+",
+    "Content": "Le Livret Nova+ offre un taux nominal annuel brut de 2,80 % (soumis au PFU de 30 %), avec un plafond de dépôt de 50 000 €. Les intérêts sont calculés quotidiennement et versés le 31 décembre."
+  },
+  {
+    "Id": "DOC-15",
+    "Category": "Compte joint",
+    "Title": "Ouverture et gestion du Compte Duo",
+    "Content": "Deux clients majeurs déjà titulaires d'un compte NovaPay individuel peuvent ouvrir gratuitement un Compte Duo partagé en 2 minutes, chacun disposant de sa propre carte virtuelle dédiée."
+  },
+  {
+    "Id": "DOC-16",
+    "Category": "Mineurs",
+    "Title": "Compte adolescent NovaTeen (12 à 17 ans)",
+    "Content": "Rattaché au compte d'un parent titulaire, NovaTeen coûte 2,90 €/mois (gratuit si le parent détient l'offre Metal). Le parent contrôle en temps réel le plafond hebdomadaire et bloque les paiements en ligne s'il le souhaite."
+  },
+  {
+    "Id": "DOC-17",
+    "Category": "Paiement mobile",
+    "Title": "Compatibilité Apple Pay et Google Pay",
+    "Content": "Toutes les cartes NovaPay (physiques et virtuelles) sont compatibles gratuitement avec Apple Pay (dès iOS 16) et Google Pay pour payer sans contact au-delà de la limite de 50 € des terminaux classiques."
+  },
+  {
+    "Id": "DOC-18",
+    "Category": "Cartes virtuelles",
+    "Title": "Cartes virtuelles éphémères à usage unique",
+    "Content": "Pour sécuriser vos achats sur internet, les numéros d'une carte éphémère sont automatiquement détruits et régénérés après chaque paiement. Inclus en illimité dans Metal (1 carte éphémère/mois en Essentiel)."
+  },
+  {
+    "Id": "DOC-19",
+    "Category": "Parrainage",
+    "Title": "Programme de parrainage NovaPay",
+    "Content": "Le parrain reçoit 20 € et le filleul 15 € dès que le filleul réalise 3 paiements par carte d'au moins 10 € chacun dans les 30 jours suivant l'ouverture, dans la limite de 5 parrainages par année civile."
+  },
+  {
+    "Id": "DOC-20",
+    "Category": "Clôture",
+    "Title": "Clôture de compte et résiliation",
+    "Content": "Un compte Essentiel se clôture sans frais à tout moment une fois le solde ramené à 0 €. Pour l'offre Metal engagée sur 12 mois, une résiliation anticipée entraîne le règlement de 50 % des mensualités restantes."
+  },
+  {
+    "Id": "DOC-21",
+    "Category": "Fiscalité",
+    "Title": "Imprimé Fiscal Unique (IFU)",
+    "Content": "Pour les détenteurs du Livret Nova+, l'Imprimé Fiscal Unique (IFU) est mis à disposition dans Documents > Fiscalité avant le 15 avril de chaque année et pré-transmis à l'administration fiscale française."
+  },
+  {
+    "Id": "DOC-22",
+    "Category": "Sécurité",
+    "Title": "Authentification forte 3D Secure et biométrie",
+    "Content": "Tout paiement en ligne de plus de 30 € requiert une validation in-app par empreinte/FaceID ou code secret à 6 chiffres. NovaPay ne demande jamais votre code secret par téléphone ou SMS."
+  },
+  {
+    "Id": "DOC-23",
+    "Category": "Compte inactif",
+    "Title": "Frais de tenue de compte inactif (Loi Eckert)",
+    "Content": "Un compte sans aucune opération ni connexion pendant 12 mois consécutifs est qualifié d'inactif : des frais légaux plafonnés à 30 €/an s'appliquent uniquement dans la limite du solde positif disponible."
+  },
+  {
+    "Id": "DOC-24",
+    "Category": "RGPD",
+    "Title": "Protection des données personnelles et contact DPO",
+    "Content": "Conformément au RGPD, les pièces comptables légales sont conservées 5 ans après clôture. Pour exercer vos droits d'accès ou d'effacement, contactez notre délégué à privacy@novapay.fr."
+  },
+  {
+    "Id": "DOC-25",
+    "Category": "Support",
+    "Title": "Horaires du service client et médiateur bancaire",
+    "Content": "Le support par chat répond du lundi au samedi de 8h à 20h (priorité 24h/24 pour les urgences Metal). En cas de litige non résolu sous 15 jours ouvrés, vous pouvez saisir gratuitement le Médiateur de l'ASF."
+  }
+]
+
