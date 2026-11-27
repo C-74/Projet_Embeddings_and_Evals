@@ -1,0 +1,122 @@
+[
+  {
+    "Id": "FAQ-01",
+    "Category": "Résiliation",
+    "Question": "Comment résilier ma formule mensuelle et stopper les prélèvements ?",
+    "Answer": "Toute demande d'annulation sans frais s'effectue directement dans Facturation > Clôturer le contrat."
+  },
+  {
+    "Id": "FAQ-02",
+    "Category": "Résiliation",
+    "Question": "Désactiver le renouvellement automatique avant l'échéance",
+    "Answer": "Pour stopper la reconduction tacite et résilier définitivement l'adhésion, décochez l'option jusqu'à 24h avant la fin du mois."
+  },
+  {
+    "Id": "FAQ-03",
+    "Category": "Pause",
+    "Question": "Mettre la formule en pause temporaire pendant les vacances",
+    "Answer": "Il est possible de geler l'accès pendant 1 à 3 mois sans perdre vos listes ni vos favoris."
+  },
+  {
+    "Id": "FAQ-04",
+    "Category": "Compte",
+    "Question": "Je veux modifier l'adresse e-mail de mon profil utilisateur",
+    "Answer": "Allez dans Profil > Sécurité pour saisir le nouvel e-mail et validez le lien de confirmation reçu."
+  },
+  {
+    "Id": "FAQ-05",
+    "Category": "Cadeau",
+    "Question": "Offrir une carte cadeau prépayée de 12 mois à un proche",
+    "Answer": "Achetez un coffret prépayé dans notre boutique ; le bénéficiaire recevra un code d'activation par courriel."
+  },
+  {
+    "Id": "FAQ-06",
+    "Category": "Facturation",
+    "Question": "Télécharger un reçu ou une quittance PDF pour ma comptabilité",
+    "Answer": "Vos justificatifs de paiement sont téléchargeables en PDF dans l'onglet Historique des transactions."
+  },
+  {
+    "Id": "FAQ-07",
+    "Category": "Paiement",
+    "Question": "Quels sont les moyens de paiement acceptés sur la plateforme ?",
+    "Answer": "Nous acceptons les cartes Visa, Mastercard, PayPal ainsi que le prélèvement SEPA."
+  },
+  {
+    "Id": "FAQ-08",
+    "Category": "Paiement",
+    "Question": "Carte bancaire expirée : comment enregistrer un nouveau moyen de paiement ?",
+    "Answer": "Cliquez sur Coordonnées bancaires dans l'espace client pour saisir votre nouvelle carte."
+  },
+  {
+    "Id": "FAQ-09",
+    "Category": "Remboursement",
+    "Question": "Quel est le délai légal de rétractation pour être remboursé ?",
+    "Answer": "Vous disposez de 14 jours après l'inscription initiale pour demander un remboursement intégral."
+  },
+  {
+    "Id": "FAQ-10",
+    "Category": "Partage",
+    "Question": "Combien d'écrans peuvent regarder des vidéos simultanément ?",
+    "Answer": "L'offre Standard autorise 2 écrans simultanés, et l'offre Famille jusqu'à 4 appareils."
+  },
+  {
+    "Id": "FAQ-11",
+    "Category": "Technique",
+    "Question": "L'application plante au démarrage sur ma Smart TV Samsung",
+    "Answer": "Videz le cache de la télévision, vérifiez les mises à jour du firmware et réinstallez l'application."
+  },
+  {
+    "Id": "FAQ-12",
+    "Category": "Technique",
+    "Question": "Télécharger des films pour les regarder hors ligne dans le train",
+    "Answer": "Sur mobile ou tablette, appuyez sur l'icône flèche sous l'épisode pour l'enregistrer localement."
+  },
+  {
+    "Id": "FAQ-13",
+    "Category": "Qualité",
+    "Question": "Quel débit internet minimum faut-il pour la 4K Ultra HD ?",
+    "Answer": "Une connexion stable d'au moins 25 Mb/s est recommandée pour profiter du flux 4K HDR."
+  },
+  {
+    "Id": "FAQ-14",
+    "Category": "Sécurité",
+    "Question": "Mot de passe oublié et accès bloqué suite à plusieurs tentatives",
+    "Answer": "Utilisez le lien Réinitialiser sur l'écran de connexion pour recevoir un code temporaire sur mon téléphone."
+  },
+  {
+    "Id": "FAQ-15",
+    "Category": "Sécurité",
+    "Question": "Comment activer la double authentification (2FA) ?",
+    "Answer": "Activez l'option 2FA dans Sécurité et scannez le QR code avec Google Authenticator ou Authy."
+  },
+  {
+    "Id": "FAQ-16",
+    "Category": "Enfants",
+    "Question": "Configurer le contrôle parental avec un code PIN",
+    "Answer": "Créez un profil Jeunesse et définissez un code PIN à 4 chiffres pour restreindre les contenus 16+ et 18+."
+  },
+  {
+    "Id": "FAQ-17",
+    "Category": "Offres",
+    "Question": "Passer de la formule Standard au forfait Famille 4K",
+    "Answer": "Le changement d'offre supérieure s'effectue dans Gérer ma formule ; le prorata est calculé automatiquement."
+  },
+  {
+    "Id": "FAQ-18",
+    "Category": "Étudiants",
+    "Question": "Proposez-vous un tarif réduit pour les étudiants ?",
+    "Answer": "Oui, -50 % sur présentation d'un certificat de scolarité valide via notre partenaire SheerID."
+  },
+  {
+    "Id": "FAQ-19",
+    "Category": "Sous-titres",
+    "Question": "Les sous-titres sont décalés par rapport au son, que faire ?",
+    "Answer": "Changez de piste audio puis revenez à la VO, ou signalez l'épisode via le bouton Drapeau du lecteur."
+  },
+  {
+    "Id": "FAQ-20",
+    "Category": "RGPD",
+    "Question": "Effacer définitivement mes données personnelles (RGPD)",
+    "Answer": "Envoyez une demande depuis Confidentialité > Supprimer mes données ou écrivez à dpo@streambox.fr."
+  }
+]

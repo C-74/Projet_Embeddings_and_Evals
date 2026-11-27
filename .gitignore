@@ -361,3 +361,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Modèles ONNX téléchargés automatiquement au lancement (trop lourds pour Git)
+models/
