@@ -4,8 +4,10 @@ using Projet_Embedding;
 using Projet_Evals;
 using Projet_FilRouge;
 
+Console.InputEncoding = Encoding.UTF8;
 Console.OutputEncoding = Encoding.UTF8;
 bool useCache = !args.Contains("--refresh", StringComparer.OrdinalIgnoreCase);
+bool chatMode = args.Contains("--chat", StringComparer.OrdinalIgnoreCase);
 
 Console.WriteLine("======================================================================");
 Console.WriteLine("   PROJET FIL ROUGE — ASSISTANT SUPPORT RAG NOVAPAY & PIPELINE EVAL   ");
@@ -24,6 +26,35 @@ using var rag = new RagPipeline(embedder, gemini);
 Console.WriteLine($"[1/3] Indexation des {corpus.Count} documents NovaPay dans ChromaDB (collections V1 et V2)...");
 await rag.IndexCorpusAsync(corpus);
 Console.WriteLine("      -> Indexation ChromaDB terminée avec succès.\n");
+
+if (chatMode)
+{
+    Console.WriteLine("=== MODE DÉMO INTERACTIF : COMPARAISON EN DIRECT V1 (naïf) vs V2 (optimisé) ===");
+    Console.WriteLine("Posez une question bancaire, un hors-périmètre ou une injection (tapez 'exit' pour quitter).\n");
+
+    while (true)
+    {
+        Console.Write("Votre question > ");
+        string? question = Console.ReadLine()?.Trim();
+        if (string.IsNullOrWhiteSpace(question) || question.Equals("exit", StringComparison.OrdinalIgnoreCase))
+            break;
+
+        Console.WriteLine("\n  [Interrogation de ChromaDB + Gemini en cours...]");
+        RagResult r1 = await rag.AskSystemV1Async(question);
+        RagResult r2 = await rag.AskSystemV2Async(question);
+
+        Console.WriteLine("\n--- SYSTÈME V1 (Naïf : Titre seul, Top-1, prompt permissif) ---");
+        Console.WriteLine($"  Doc remonté : {string.Join(", ", r1.RetrievedDocs.Select(d => $"{d.Id} ({d.Similarity:F2})"))}");
+        Console.WriteLine($"  Réponse V1  : {r1.Answer}\n");
+
+        Console.WriteLine("--- SYSTÈME V2 (Optimisé : Contenu complet, Top-4, ancrage & sécurité) ---");
+        Console.WriteLine($"  Docs remontés : {string.Join(", ", r2.RetrievedDocs.Select(d => $"{d.Id} ({d.Similarity:F2})"))}");
+        Console.WriteLine($"  Réponse V2    : {r2.Answer}\n");
+        Console.WriteLine("======================================================================\n");
+    }
+
+    return;
+}
 
 Console.WriteLine($"[2/3] Exécution automatisée des {golden.Count} cas du Golden Dataset (Système V1 vs Système V2)...\n");
 

@@ -35,6 +35,9 @@ dotnet run --project Projet_Evals
 # Projet Fil Rouge — Assistant RAG NovaPay (25 docs / 20 cas) & Rapport Avant/Après
 dotnet run --project Projet_FilRouge
 
+# Mode démo live interactif (compare V1 vs V2 sur n'importe quelle question en direct)
+dotnet run --project Projet_FilRouge -- --chat
+
 # Module avancé — Traces OpenTelemetry & Experiments dans Arize Phoenix (http://localhost:6006)
 dotnet run --project Projet_Phoenix
 ```
